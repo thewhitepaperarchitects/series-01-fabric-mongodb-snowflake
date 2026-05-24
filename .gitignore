@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+*.pyc
+
+# Environment and credentials — never commit these
+.env
+*.json
+service_account*.json
+profiles.yml
+connection_profiles.yml
+secrets.yaml
+
+# dbt
+dbt_packages/
+target/
+logs/
+dbt_modules/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Fabric
+*.pbix
+*.Dataset
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Terraform / Bicep state
+*.tfstate
+*.tfstate.backup
+.terraform/
